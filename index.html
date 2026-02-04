@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренажер: Спинной мозг и нервная система (7 класс)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 40px;
+            padding: 25px;
+            border-radius: 15px;
+            background: #f8f9fa;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #4b6cb7;
+        }
+
+        h2 {
+            color: #4b6cb7;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            display: flex;
+            align-items: center;
+        }
+
+        h2:before {
+            content: "📚";
+            margin-right: 10px;
+            font-size: 1.5em;
+        }
+
+        h3 {
+            color: #182848;
+            margin: 20px 0 15px;
+            font-size: 1.4em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 1em;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background: #4b6cb7;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background: #f2f4f8;
+        }
+
+        .info-box {
+            background: #e7f3ff;
+            border-left: 5px solid #4b6cb7;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .diagram {
+            text-align: center;
+            margin: 25px 0;
+            padding: 20px;
+            background: white;
+            border: 2px dashed #4b6cb7;
+            border-radius: 10px;
+        }
+
+        .diagram-title {
+            font-weight: bold;
+            color: #4b6cb7;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .arrow {
+            font-size: 2em;
+            color: #4b6cb7;
+            margin: 0 5px;
+        }
+
+        .task-level {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .level-1 { background: #4CAF50; }
+        .level-2 { background: #FF9800; }
+        .level-3 { background: #F44336; }
+
+        .question {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s;
+        }
+
+        .question:hover {
+            border-color: #4b6cb7;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .options label {
+            display: block;
+            padding: 10px;
+            margin: 8px 0;
+            background: #f8f9fa;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .options label:hover {
+            background: #e3f2fd;
+        }
+
+        .options input[type="radio"] {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .options input[type="checkbox"] {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .blank {
+            display: inline-block;
+            width: 150px;
+            border-bottom: 2px solid #4b6cb7;
+            margin: 0 5px;
+            text-align: center;
+            padding: 5px;
+            background: #f8f9fa;
+        }
+
+        .matching-table {
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        .matching-table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        .matching-table select {
+            width: 100%;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        .crossword {
+            display: grid;
+            grid-template-columns: repeat(6, 50px);
+            gap: 2px;
+            margin: 20px auto;
+        }
+
+        .crossword-cell {
+            width: 50px;
+            height: 50px;
+            background: white;
+            border: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .crossword-cell.black {
+            background: #333;
+        }
+
+        .crossword-cell input {
+            width: 90%;
+            height: 90%;
+            text-align: center;
+            font-size: 1em;
+            border: none;
+            background: transparent;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-check {
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+        }
+
+        .btn-reset {
+            background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+            color: white;
+        }
+
+        .btn-show-answers {
+            background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+            color: white;
+        }
+
+        .btn-download {
+            background: linear-gradient(135deg, #FF9800 0%, #F57C00 100%);
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            margin-top: 20px;
+        }
+
+        .result {
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            font-weight: bold;
+            text-align: center;
+            display: none;
+        }
+
+        .result.success {
+            background: #d4edda;
+            color: #155724;
+            border: 2px solid #c3e6cb;
+        }
+
+        .result.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 2px solid #f5c6cb;
+        }
+
+        .correct {
+            background: #d4edda !important;
+            border-color: #c3e6cb !important;
+        }
+
+        .incorrect {
+            background: #f8d7da !important;
+            border-color: #f5c6cb !important;
+        }
+
+        .answer-key {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            display: none;
+        }
+
+        .answer-key.show {
+            display: block;
+        }
+
+        .answer-key h4 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+
+        .answer-key p {
+            color: #856404;
+            margin: 5px 0;
+        }
+
+        .score-display {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #4b6cb7;
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background: #e7f3ff;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .crossword {
+                grid-template-columns: repeat(6, 40px);
+            }
+
+            .crossword-cell {
+                width: 40px;
+                height: 40px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 Спинной мозг и нервная система</h1>
+            <p class="subtitle">Интерактивный тренажер для 7 класса</p>
+        </header>
+
+        <div class="content">
+            <!-- Теоретическая часть -->
+            <section id="theory">
+                <h2>📖 Теоретическая часть</h2>
+
+                <h3>Что такое нервная система?</h3>
+                <p><strong>Нервная система</strong> — это совокупность органов, обеспечивающих связь организма с внешней средой и регуляцию работы всех систем тела.</p>
+
+                <div class="info-box">
+                    <strong>Нервная система состоит из:</strong><br>
+                    • <strong>Центральной нервной системы (ЦНС)</strong>: головной и спинной мозг<br>
+                    • <strong>Периферической нервной системы (ПНС)</strong>: нервы и нервные узлы
+                </div>
+
+                <h3>Спинной мозг: строение и функции</h3>
+
+                <table>
+                    <tr>
+                        <th>Характеристика</th>
+                        <th>Описание</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Расположение</strong></td>
+                        <td>В позвоночном канале, защищён позвонками</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Длина</strong></td>
+                        <td>~45 см у взрослого человека</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Внешний вид</strong></td>
+                        <td>Цилиндрический тяж серовато-белого цвета</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Строение</strong></td>
+                        <td>• <strong>Серое вещество</strong> (в центре, форма «бабочки») — тела нейронов<br>
+                            • <strong>Белое вещество</strong> (снаружи) — нервные волокна</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Сегменты</strong></td>
+                        <td>31 сегмент: шейные (8), грудные (12), поясничные (5), крестцовые (5), копчиковый (1)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Функции</strong></td>
+                        <td>1. <strong>Рефлекторная</strong> — осуществление безусловных рефлексов<br>
+                            2. <strong>Проводниковая</strong> — передача импульсов к головному мозгу и от него</td>
+                    </tr>
+                </table>
+
+                <h3>Рефлекторная дуга</h3>
+                <div class="diagram">
+                    <div class="diagram-title">Схема рефлекторной дуги (на примере коленного рефлекса):</div>
+                    <div style="font-size: 1.1em; font-weight: bold;">
+                        Рецептор <span class="arrow">→</span> Чувствительный нейрон <span class="arrow">→</span> Вставочный нейрон (в спинном мозге) <span class="arrow">→</span> Двигательный нейрон <span class="arrow">→</span> Исполнительный орган (мышца)
+                    </div>
+                </div>
+            </section>
+
+            <!-- Уровень 1 -->
+            <section id="level1">
+                <div class="task-level level-1">🔹 Уровень 1 (базовый) — «Проверь себя»</div>
+
+                <div class="question">
+                    <h3>Задание 1. Выбери правильный ответ:</h3>
+                    <p><strong>1. Где расположен спинной мозг?</strong></p>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="a"> а) в черепной коробке</label>
+                        <label><input type="radio" name="q1" value="b"> б) в позвоночном канале</label>
+                        <label><input type="radio" name="q1" value="c"> в) в грудной клетке</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <p><strong>2. Серое вещество спинного мозга состоит из:</strong></p>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="a"> а) нервных волокон</label>
+                        <label><input type="radio" name="q2" value="b"> б) тел нейронов</label>
+                        <label><input type="radio" name="q2" value="c"> в) кровеносных сосудов</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <p><strong>3. Сколько сегментов у спинного мозга?</strong></p>
+                    <div class="options">
+                        <label><input type="radio" name="q3" value="a"> а) 25</label>
+                        <label><input type="radio" name="q3" value="b"> б) 31</label>
+                        <label><input type="radio" name="q3" value="c"> в) 40</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Задание 2. «Верно/неверно» — отметь верные утверждения:</h3>
+                    <div class="options">
+                        <label><input type="checkbox" name="q4a"> Спинной мозг защищён позвонками</label>
+                        <label><input type="checkbox" name="q4b"> Белое вещество находится в центре спинного мозга</label>
+                        <label><input type="checkbox" name="q4c"> Спинной мозг проводит нервные импульсы к головному мозгу</label>
+                        <label><input type="checkbox" name="q4d"> Рефлекторная функция работает без участия головного мозга</label>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-check" onclick="checkLevel1()">✅ Проверить</button>
+                    <button class="btn btn-reset" onclick="resetLevel1()">🔄 Сбросить</button>
+                </div>
+
+                <div id="result1" class="result"></div>
+                <div id="score1" class="score-display">Ваш результат: 0/7 баллов</div>
+            </section>
+
+            <!-- Уровень 2 -->
+            <section id="level2">
+                <div class="task-level level-2">🔸 Уровень 2 (средний) — «Разбираемся глубже»</div>
+
+                <div class="question">
+                    <h3>Задание 3. Установи соответствие:</h3>
+                    <table class="matching-table">
+                        <tr>
+                            <th>Структура</th>
+                            <th>Функция</th>
+                        </tr>
+                        <tr>
+                            <td>1. Серое вещество</td>
+                            <td>
+                                <select id="match1">
+                                    <option value="">Выбери...</option>
+                                    <option value="A">А. Передача импульсов вверх/вниз</option>
+                                    <option value="B">Б. Обработка рефлексов</option>
+                                    <option value="V">В. Двигательные нейроны</option>
+                                    <option value="G">Г. Чувствительные нейроны</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2. Белое вещество</td>
+                            <td>
+                                <select id="match2">
+                                    <option value="">Выбери...</option>
+                                    <option value="A">А. Передача импульсов вверх/вниз</option>
+                                    <option value="B">Б. Обработка рефлексов</option>
+                                    <option value="V">В. Двигательные нейроны</option>
+                                    <option value="G">Г. Чувствительные нейроны</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3. Передние корешки</td>
+                            <td>
+                                <select id="match3">
+                                    <option value="">Выбери...</option>
+                                    <option value="A">А. Передача импульсов вверх/вниз</option>
+                                    <option value="B">Б. Обработка рефлексов</option>
+                                    <option value="V">В. Двигательные нейроны</option>
+                                    <option value="G">Г. Чувствительные нейроны</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4. Задние корешки</td>
+                            <td>
+                                <select id="match4">
+                                    <option value="">Выбери...</option>
+                                    <option value="A">А. Передача импульсов вверх/вниз</option>
+                                    <option value="B">Б. Обработка рефлексов</option>
+                                    <option value="V">В. Двигательные нейроны</option>
+                                    <option value="G">Г. Чувствительные нейроны</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question">
+                    <h3>Задание 4. Заполни пропуски в схеме рефлекторной дуги:</h3>
+                    <p style="font-size: 1.1em; font-weight: bold; text-align: center;">
+                        Рецептор <span class="arrow">→</span> 
+                        <input type="text" id="blank1" class="blank" placeholder="...">
+                        нейрон <span class="arrow">→</span> 
+                        <input type="text" id="blank2" class="blank" placeholder="...">
+                        нейрон <span class="arrow">→</span> 
+                        <input type="text" id="blank3" class="blank" placeholder="...">
+                        нейрон <span class="arrow">→</span> Рабочий орган
+                    </p>
+                </div>
+
+                <div class="question">
+                    <h3>Задание 5. Объясни:</h3>
+                    <p><strong>Почему при повреждении спинного мозга человек теряет чувствительность и движение ниже места травмы?</strong></p>
+                    <textarea id="answer5" rows="4" style="width: 100%; padding: 10px; margin-top: 10px; border: 2px solid #ddd; border-radius: 8px;" placeholder="Напиши свой ответ здесь..."></textarea>
+                    <div class="answer-key">
+                        <h4>💡 Подсказка для самопроверки:</h4>
+                        <p>Спинной мозг выполняет проводниковую функцию — передаёт импульсы между телом и головным мозгом. При разрыве «провод» нарушается.</p>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-check" onclick="checkLevel2()">✅ Проверить</button>
+                    <button class="btn btn-reset" onclick="resetLevel2()">🔄 Сбросить</button>
+                </div>
+
+                <div id="result2" class="result"></div>
+                <div id="score2" class="score-display">Ваш результат: 0/7 баллов</div>
+            </section>
+
+            <!-- Уровень 3 -->
+            <section id="level3">
+                <div class="task-level level-3">🔺 Уровень 3 (повышенный) — «Мыслим как учёные»</div>
+
+                <div class="question">
+                    <h3>Задание 6. Ситуационная задача:</h3>
+                    <p><strong>При ударе молоточком по сухожилию под коленкой нога разгибается. Этот рефлекс сохраняется даже у человека с повреждённым головным мозгом. Почему? Какие отделы нервной системы участвуют?</strong></p>
+                    <textarea id="answer6" rows="5" style="width: 100%; padding: 10px; margin-top: 10px; border: 2px solid #ddd; border-radius: 8px;" placeholder="Напиши свой ответ здесь..."></textarea>
+                    <div class="answer-key">
+                        <h4>📋 Критерии правильного ответа:</h4>
+                        <p>✓ Рефлекс спинномозговой (не требует участия головного мозга)</p>
+                        <p>✓ Участвуют: рецептор → чувствительный нейрон → вставочный нейрон в спинном мозге → двигательный нейрон → мышца</p>
+                        <p>✓ Доказывает рефлекторную функцию спинного мозга</p>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Задание 7. Сравни функции головного и спинного мозга:</h3>
+                    <table style="width: 100%; margin-top: 15px;">
+                        <tr>
+                            <th>Функция</th>
+                            <th>Головной мозг</th>
+                            <th>Спинной мозг</th>
+                        </tr>
+                        <tr>
+                            <td>Анализ информации</td>
+                            <td><input type="checkbox" id="comp1a"></td>
+                            <td><input type="checkbox" id="comp1b"></td>
+                        </tr>
+                        <tr>
+                            <td>Простые рефлексы (отдернуть руку от огня)</td>
+                            <td><input type="checkbox" id="comp2a"></td>
+                            <td><input type="checkbox" id="comp2b"></td>
+                        </tr>
+                        <tr>
+                            <td>Передача импульсов</td>
+                            <td><input type="checkbox" id="comp3a"></td>
+                            <td><input type="checkbox" id="comp3b"></td>
+                        </tr>
+                        <tr>
+                            <td>Мышление, память</td>
+                            <td><input type="checkbox" id="comp4a"></td>
+                            <td><input type="checkbox" id="comp4b"></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question">
+                    <h3>Задание 8. Кроссворд «Нервная система»:</h3>
+                    
+                    <div style="margin: 20px 0;">
+                        <strong>По горизонтали:</strong><br>
+                        3. Нейрон, передающий импульс к мышце<br>
+                        5. Защитная оболочка спинного мозга (мозговые оболочки)<br>
+                        6. Отдел ЦНС в позвоночнике
+                    </div>
+                    
+                    <div style="margin: 20px 0;">
+                        <strong>По вертикали:</strong><br>
+                        1. Реакция организма на раздражение (рефлекс)<br>
+                        2. Скопление тел нейронов в ЦНС<br>
+                        4. Пучок нервных волокон в ПНС
+                    </div>
+
+                    <div class="crossword" style="margin: 30px auto; width: fit-content;">
+                        <!-- Row 1 -->
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw1"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <!-- Row 2 -->
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw2"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw3"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw4"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw5"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw6"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw7"></div>
+                        <!-- Row 3 -->
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw8"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw9"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <!-- Row 4 -->
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw10"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw11"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw12"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw13"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw14"></div>
+                        <!-- Row 5 -->
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw15"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw16"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <!-- Row 6 -->
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw17"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw18"></div>
+                        <div class="crossword-cell"><input type="text" maxlength="1" id="cw19"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                        <div class="crossword-cell black"></div>
+                    </div>
+
+                    <div class="answer-key">
+                        <h4>🔑 Ответы:</h4>
+                        <p>По горизонтали: 3. Двигательный, 5. Оболочки, 6. Спинной</p>
+                        <p>По вертикали: 1. Рефлекс, 2. Ядро, 4. Нерв</p>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-check" onclick="checkLevel3()">✅ Проверить</button>
+                    <button class="btn btn-reset" onclick="resetLevel3()">🔄 Сбросить</button>
+                    <button class="btn btn-show-answers" onclick="showAnswers()">📖 Показать все ответы</button>
+                </div>
+
+                <div id="result3" class="result"></div>
+                <div id="score3" class="score-display">Ваш результат: 0/10 баллов</div>
+            </section>
+
+            <!-- Общий результат -->
+            <section id="final-score">
+                <h2>🏆 Общий результат</h2>
+                <div id="total-score" class="score-display" style="font-size: 1.5em; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+                    Всего набрано: 0/24 баллов
+                </div>
+                <button class="btn btn-download" onclick="downloadResults()">
+                    📥 Скачать результаты
+                </button>
+            </section>
+        </div>
+
+        <footer>
+            <p>Интерактивный тренажер по биологии для 7 класса | Тема: Спинной мозг и нервная система</p>
+            <p style="margin-top: 10px; font-size: 0.85em; color: #999;">© 2026 | Создано для учебных целей</p>
+        </footer>
+    </div>
+
+    <script>
+        // Уровень 1
+        function checkLevel1() {
+            let score = 0;
+            
+            // Вопрос 1
+            const q1 = document.querySelector('input[name="q1"]:checked');
+            const q1Correct = q1 && q1.value === 'b';
+            if (q1Correct) score++;
+            
+            // Вопрос 2
+            const q2 = document.querySelector('input[name="q2"]:checked');
+            const q2Correct = q2 && q2.value === 'b';
+            if (q2Correct) score++;
+            
+            // Вопрос 3
+            const q3 = document.querySelector('input[name="q3"]:checked');
+            const q3Correct = q3 && q3.value === 'b';
+            if (q3Correct) score++;
+            
+            // Вопрос 4
+            const q4a = document.querySelector('input[name="q4a"]').checked;
+            const q4b = document.querySelector('input[name="q4b"]').checked;
+            const q4c = document.querySelector('input[name="q4c"]').checked;
+            const q4d = document.querySelector('input[name="q4d"]').checked;
+            
+            const q4Correct = q4a && !q4b && q4c && q4d;
+            if (q4Correct) score += 4;
+            
+            // Показать результат
+            const resultDiv = document.getElementById('result1');
+            const scoreDiv = document.getElementById('score1');
+            
+            if (score === 7) {
+                resultDiv.className = 'result success';
+                resultDiv.textContent = '🎉 Отлично! Все ответы правильные!';
+            } else if (score >= 4) {
+                resultDiv.className = 'result success';
+                resultDiv.textContent = `👍 Хорошо! Правильных ответов: ${score}/7`;
+            } else {
+                resultDiv.className = 'result error';
+                resultDiv.textContent = `🤔 Нужно повторить теорию. Правильных ответов: ${score}/7`;
+            }
+            
+            scoreDiv.textContent = `Ваш результат: ${score}/7 баллов`;
+            resultDiv.style.display = 'block';
+            
+            updateTotalScore();
+        }
+        
+        function resetLevel1() {
+            document.querySelectorAll('input[name="q1"], input[name="q2"], input[name="q3"]').forEach(el => el.checked = false);
+            document.querySelectorAll('input[name="q4a"], input[name="q4b"], input[name="q4c"], input[name="q4d"]').forEach(el => el.checked = false);
+            document.getElementById('result1').style.display = 'none';
+            document.getElementById('score1').textContent = 'Ваш результат: 0/7 баллов';
+            updateTotalScore();
+        }
+        
+        // Уровень 2
+        function checkLevel2() {
+            let score = 0;
+            
+            // Задание 3 - соответствие
+            const match1 = document.getElementById('match1').value;
+            const match2 = document.getElementById('match2').value;
+            const match3 = document.getElementById('match3').value;
+            const match4 = document.getElementById('match4').value;
+            
+            if (match1 === 'B') score++;
+            if (match2 === 'A') score++;
+            if (match3 === 'V') score++;
+            if (match4 === 'G') score++;
+            
+            // Задание 4 - пропуски
+            const blank1 = document.getElementById('blank1').value.toLowerCase().trim();
+            const blank2 = document.getElementById('blank2').value.toLowerCase().trim();
+            const blank3 = document.getElementById('blank3').value.toLowerCase().trim();
+            
+            if (blank1 === 'чувствительный' || blank1 === 'афферентный') score++;
+            if (blank2 === 'вставочный' || blank2 === 'промежуточный') score++;
+            if (blank3 === 'двигательный' || blank3 === 'эфферентный') score++;
+            
+            // Показать результат
+            const resultDiv = document.getElementById('result2');
+            const scoreDiv = document.getElementById('score2');
+            
+            if (score === 7) {
+                resultDiv.className = 'result success';
+                resultDiv.textContent = '🎉 Отлично! Все ответы правильные!';
+            } else if (score >= 4) {
+                resultDiv.className = 'result success';
+                resultDiv.textContent = `👍 Хорошо! Правильных ответов: ${score}/7`;
+            } else {
+                resultDiv.className = 'result error';
+                resultDiv.textContent = `🤔 Нужно повторить теорию. Правильных ответов: ${score}/7`;
+            }
+            
+            scoreDiv.textContent = `Ваш результат: ${score}/7 баллов`;
+            resultDiv.style.display = 'block';
+            
+            updateTotalScore();
+        }
+        
+        function resetLevel2() {
+            document.getElementById('match1').value = '';
+            document.getElementById('match2').value = '';
+            document.getElementById('match3').value = '';
+            document.getElementById('match4').value = '';
+            document.getElementById('blank1').value = '';
+            document.getElementById('blank2').value = '';
+            document.getElementById('blank3').value = '';
+            document.getElementById('answer5').value = '';
+            document.getElementById('result2').style.display = 'none';
+            document.getElementById('score2').textContent = 'Ваш результат: 0/7 баллов';
+            updateTotalScore();
+        }
+        
+        // Уровень 3
+        function checkLevel3() {
+            let score = 0;
+            
+            // Задание 7 - сравнение
+            const comp1a = document.getElementById('comp1a').checked;
+            const comp1b = document.getElementById('comp1b').checked;
+            const comp2a = document.getElementById('comp2a').checked;
+            const comp2b = document.getElementById('comp2b').checked;
+            const comp3a = document.getElementById('comp3a').checked;
+            const comp3b = document.getElementById('comp3b').checked;
+            const comp4a = document.getElementById('comp4a').checked;
+            const comp4b = document.getElementById('comp4b').checked;
+            
+            if (comp1a && !comp1b) score++;
+            if (!comp2a && comp2b) score++;
+            if (comp3a && comp3b) score++;
+            if (comp4a && !comp4b) score++;
+            
+            // Задание 8 - кроссворд
+            // Ответы: 1-рефлекс, 2-ядро, 3-двигательный, 4-нерв, 5-оболочки, 6-спинной
+            // Проверяем только первые буквы для простоты
+            const cw1 = document.getElementById('cw1').value.toLowerCase();
+            const cw2 = document.getElementById('cw2').value.toLowerCase();
+            const cw3 = document.getElementById('cw3').value.toLowerCase();
+            const cw4 = document.getElementById('cw4').value.toLowerCase();
+            const cw5 = document.getElementById('cw5').value.toLowerCase();
+            const cw6 = document.getElementById('cw6').value.toLowerCase();
+            
+            if (cw1 === 'р') score++;
+            if (cw2 === 'я') score++;
+            if (cw3 === 'д') score++;
+            if (cw4 === 'н') score++;
+            if (cw5 === 'о') score++;
+            if (cw6 === 'с') score++;
+            
+            // Показать результат
+            const resultDiv = document.getElementById('result3');
+            const scoreDiv = document.getElementById('score3');
+            
+            if (score === 10) {
+                resultDiv.className = 'result success';
+                resultDiv.textContent = '🎉 Отлично! Все ответы правильные!';
+            } else if (score >= 6) {
+                resultDiv.className = 'result success';
+                resultDiv.textContent = `👍 Хорошо! Правильных ответов: ${score}/10`;
+            } else {
+                resultDiv.className = 'result error';
+                resultDiv.textContent = `🤔 Нужно повторить теорию. Правильных ответов: ${score}/10`;
+            }
+            
+            scoreDiv.textContent = `Ваш результат: ${score}/10 баллов`;
+            resultDiv.style.display = 'block';
+            
+            updateTotalScore();
+        }
+        
+        function resetLevel3() {
+            document.getElementById('answer6').value = '';
+            document.querySelectorAll('#level3 input[type="checkbox"]').forEach(el => el.checked = false);
+            document.querySelectorAll('.crossword-cell input').forEach(el => el.value = '');
+            document.getElementById('result3').style.display = 'none';
+            document.getElementById('score3').textContent = 'Ваш результат: 0/10 баллов';
+            updateTotalScore();
+        }
+        
+        function showAnswers() {
+            // Показать все блоки с ответами
+            document.querySelectorAll('.answer-key').forEach(el => {
+                el.classList.add('show');
+            });
+            
+            // Показать правильные ответы для кроссворда
+            const answers = {
+                'cw1': 'р', 'cw2': 'я', 'cw3': 'д', 'cw4': 'н', 'cw5': 'о', 'cw6': 'с',
+                'cw7': 'е', 'cw8': 'ф', 'cw9': 'в', 'cw10': 'л', 'cw11': 'е', 'cw12': 'р',
+                'cw13': 'в', 'cw14': 'ы', 'cw15': 'е', 'cw16': 'к', 'cw17': 'с', 'cw18': 'п',
+                'cw19': 'и'
+            };
+            
+            for (let key in answers) {
+                document.getElementById(key).value = answers[key];
+            }
+            
+            // Показать правильные ответы для сравнения
+            document.getElementById('comp1a').checked = true;
+            document.getElementById('comp1b').checked = false;
+            document.getElementById('comp2a').checked = false;
+            document.getElementById('comp2b').checked = true;
+            document.getElementById('comp3a').checked = true;
+            document.getElementById('comp3b').checked = true;
+            document.getElementById('comp4a').checked = true;
+            document.getElementById('comp4b').checked = false;
+        }
+        
+        function updateTotalScore() {
+            let total = 0;
+            
+            // Получаем баллы из каждого уровня
+            const score1Text = document.getElementById('score1').textContent;
+            const score2Text = document.getElementById('score2').textContent;
+            const score3Text = document.getElementById('score3').textContent;
+            
+            const score1 = parseInt(score1Text.split(':')[1].split('/')[0]) || 0;
+            const score2 = parseInt(score2Text.split(':')[1].split('/')[0]) || 0;
+            const score3 = parseInt(score3Text.split(':')[1].split('/')[0]) || 0;
+            
+            total = score1 + score2 + score3;
+            
+            document.getElementById('total-score').textContent = `Всего набрано: ${total}/24 баллов`;
+        }
+        
+        function downloadResults() {
+            const score1 = document.getElementById('score1').textContent;
+            const score2 = document.getElementById('score2').textContent;
+            const score3 = document.getElementById('score3').textContent;
+            const total = document.getElementById('total-score').textContent;
+            
+            const content = `РЕЗУЛЬТАТЫ ТРЕНАЖЕРА
+========================
+
+Тема: Спинной мозг и нервная система (7 класс)
+
+${score1}
+${score2}
+${score3}
+
+${total}
+
+Дата прохождения: ${new Date().toLocaleDateString('ru-RU')}
+
+========================
+Сохранено из интерактивного тренажера
+`;
+            
+            const blob = new Blob([content], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'результаты_тренажера_спинной_мозг.txt';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
